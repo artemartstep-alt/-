@@ -1,0 +1,8 @@
+# Telegram Bot API
+python-telegram-bot==21.5
+
+# Timezone support
+pytz==2024.1
+
+# Database (встроена в Python, но для ясности)
+# sqlite3 - встроена в Python
